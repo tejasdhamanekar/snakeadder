@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake - Classic Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- Left Side: Game Board -->
+        <div class="game-left">
+            <div class="game-board-container">
+                <canvas id="gameCanvas" width="500" height="500"></canvas>
+            </div>
+            
+            <!-- Control Buttons -->
+            <div class="controls">
+                <button id="startBtn" class="control-btn start-btn">▶ Start</button>
+                <button id="pauseBtn" class="control-btn pause-btn" disabled>⏸ Pause</button>
+                <button id="resumeBtn" class="control-btn resume-btn" disabled>▶ Resume</button>
+                <button id="resetBtn" class="control-btn reset-btn">↻ Reset</button>
+            </div>
+        </div>
+
+        <!-- Right Side: Snake Image & Scoreboard -->
+        <div class="game-right">
+            <!-- Scoreboard -->
+            <div class="scoreboard">
+                <div class="score-box">
+                    <div class="score-label">Score</div>
+                    <div class="score-value" id="currentScore">0</div>
+                </div>
+                <div class="score-box">
+                    <div class="score-label">High Score</div>
+                    <div class="score-value" id="highScore">0</div>
+                </div>
+            </div>
+
+            <!-- Snake Background Image -->
+            <div class="snake-background">
+                <img src="https://images.unsplash.com/photo-1589128777073-5244b374ef71?w=500&h=600&fit=crop" alt="Cartoon Snake" class="snake-image">
+            </div>
+
+            <!-- Game Over Modal -->
+            <div id="gameOverModal" class="modal hidden">
+                <div class="modal-content">
+                    <h2 class="modal-title">Game Over!</h2>
+                    <div class="final-scores">
+                        <div class="final-score-item">
+                            <span class="final-label">Final Score</span>
+                            <span class="final-value" id="finalScore">0</span>
+                        </div>
+                        <div class="final-score-item">
+                            <span class="final-label">Best Score</span>
+                            <span class="final-value" id="bestScore">0</span>
+                        </div>
+                    </div>
+                    <button id="playAgainBtn" class="play-again-btn">Play Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
